@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felony Navidad</title>
+<meta name="description" content="An open-world Christmas crime comedy. You are Santa. It is Christmas night. Rob everyone. Free, plays in your browser.">
+<meta property="og:title" content="Felony Navidad">
+<meta property="og:description" content="You are Santa. It is Christmas night. Rob everyone. Free in your browser.">
+<meta property="og:image" content="https://spicydennis.github.io/felony-navidad/img/hero.jpg">
+<link rel="icon" href="img/icon.png">
+<style>
+:root { --night:#0a0f20; --deep:#111a36; --cream:#fff4dd; --gold:#ffd98a; --red:#c22633; --dim:#a9b4d6; }
+* { box-sizing:border-box; margin:0 }
+body { background:var(--night); color:var(--cream); font:18px/1.55 "Trebuchet MS", "Segoe UI", system-ui, sans-serif }
+a { color:var(--gold) }
+.hero { position:relative; min-height:min(100vh, 900px); display:flex; align-items:center; background:url(img/hero.jpg) 60% center/cover }
+.hero::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(10,15,32,.93) 0%, rgba(10,15,32,.62) 45%, rgba(10,15,32,.05) 75%), linear-gradient(0deg, var(--night) 0%, transparent 22%) }
+.hero > div { position:relative; padding:48px clamp(22px, 6vw, 96px); max-width:760px }
+.hero img { width:min(560px, 86vw); display:block; margin-bottom:22px }
+.hero p { font-size:clamp(19px, 2.2vw, 24px); max-width:30em; margin-bottom:28px; text-wrap:pretty }
+.go { display:flex; flex-wrap:wrap; gap:14px; align-items:center }
+.btn { display:inline-block; padding:15px 30px; border-radius:12px; font-weight:700; text-decoration:none; color:var(--cream); border:2px solid rgba(255,217,138,.45) }
+.btn.play { background:var(--red); border-color:var(--gold); font-size:23px; padding:17px 42px }
+.btn:hover, .btn:focus-visible { background:var(--gold); color:#2b1010; outline:none }
+small { color:var(--dim); font-size:15px }
+main { max-width:1120px; margin:0 auto; padding:26px clamp(20px, 4vw, 40px) 70px }
+h2 { color:var(--gold); font-size:30px; margin:52px 0 16px; text-wrap:balance }
+.shots { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:14px }
+.shots img { width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:10px; display:block }
+.shots figcaption { color:var(--dim); font-size:15px; padding:7px 2px 0 }
+.cols { columns:2 340px; column-gap:44px; padding-left:20px }
+.cols li { break-inside:avoid; margin-bottom:9px }
+table { border-collapse:collapse; width:100%; max-width:760px }
+td { padding:8px 14px 8px 0; border-bottom:1px solid #223060; vertical-align:top }
+td:first-child { color:var(--gold); font-weight:700; white-space:nowrap }
+.rel { border-left:3px solid var(--red); padding:2px 0 2px 18px; margin-bottom:20px; white-space:pre-line }
+.rel b { color:var(--gold) }
+footer { color:var(--dim); font-size:15px; text-align:center; padding:0 20px 40px }
+</style>
+</head>
+<body>
+<header class="hero"><div>
+  <img src="img/logo.png" alt="Felony Navidad">
+  <p>You are Santa. It is Christmas night. The town is asleep, the chimneys are wide open, and you are done giving things away.</p>
+  <div class="go">
+    <a class="btn play" href="play/">Play now</a>
+    <a class="btn" href="https://github.com/SpicyDennis/felony-navidad/releases/latest/download/FelonyNavidad-windows.zip">Download for Windows</a>
+  </div>
+  <p style="margin:16px 0 0"><small>Free. Runs in a desktop browser with a mouse and keyboard, or a gamepad. The first load is about 20 MB. <span id="ver"></span></small></p>
+</div></header>
+<main>
+  <h2>What you can get up to</h2>
+  <ul class="cols">
+    <li>Fly a reindeer over town, land on any roof and go down the chimney</li>
+    <li>Rob 22 houses, each with its own rooms, tree and deeply odd family</li>
+    <li>Steal the toaster, the toilet, the piano, the tree, all eleven cats</li>
+    <li>Eat the cookies. Get fatter. Get stuck in chimneys</li>
+    <li>Turn people into snowmen, or make the whole square dance</li>
+    <li>Throw an overworked elf at your problems</li>
+    <li>Belly-slide down a roof and through a group of carolers</li>
+    <li>Steal the snowplow, a police cruiser, or the company sleigh</li>
+    <li>Fire yourself out of a cannon. Unplug Christmas. Topple the town tree</li>
+    <li>Get so naughty that they send Krampus</li>
+  </ul>
+  <h2>Evidence</h2>
+  <div class="shots">
+    <figure><img src="img/shot1.jpg" alt="Santa belly-sliding into a group of people in the town square" loading="lazy"><figcaption>Exhibit A: ten-pin carolling</figcaption></figure>
+    <figure><img src="img/shot2.jpg" alt="A wizard's living room with a Christmas tree made of books" loading="lazy"><figcaption>Exhibit B: a tree made of books, briefly</figcaption></figure>
+    <figure><img src="img/shot3.jpg" alt="Santa in the town square with police closing in" loading="lazy"><figcaption>Exhibit C: a misunderstanding in the square</figcaption></figure>
+  </div>
+  <h2>Controls</h2>
+  <table>
+    <tr><td>WASD, Shift</td><td>Move, run</td></tr>
+    <tr><td>Mouse</td><td>Look, left click to attack, right click to aim</td></tr>
+    <tr><td>E</td><td>Everything useful: ride, steal, doors, chimneys. Hold it for big things</td></tr>
+    <tr><td>Space, C</td><td>Jump, belly-slide. In the air: up and down</td></tr>
+    <tr><td>Q</td><td>Pick up a person or a sofa. Left click to throw</td></tr>
+    <tr><td>R, H, G, B</td><td>Whistle for your reindeer, ho ho ho, leave a present, dance</td></tr>
+    <tr><td>1 to 8, wheel</td><td>Weapons</td></tr>
+    <tr><td>Tab, N, V, Esc</td><td>Naughty deeds, radio, first person, pause</td></tr>
+  </table>
+  <h2 id="new" hidden>What's new</h2>
+  <div id="rels"></div>
+</main>
+<footer>Cartoon violence throughout. No reindeer were harmed; several were annoyed.</footer>
+<script>
+fetch('play/version.txt').then(r => r.ok ? r.text() : '').then(t => { if (t) document.getElementById('ver').textContent = 'Version ' + t.trim() + '.'; });
+fetch('https://api.github.com/repos/SpicyDennis/felony-navidad/releases?per_page=6').then(r => r.ok ? r.json() : []).then(list => {
+  if (!list.length) return;
+  document.getElementById('new').hidden = false;
+  for (const r of list) {
+    const d = document.createElement('div'), b = document.createElement('b');
+    d.className = 'rel';
+    b.textContent = r.name + '  (' + r.published_at.slice(0, 10) + ')';
+    d.append(b, '\n' + (r.body || ''));
+    document.getElementById('rels').append(d);
+  }
+}).catch(() => {});
+</script>
+</body>
+</html>
